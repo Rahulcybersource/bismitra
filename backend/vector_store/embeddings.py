@@ -2,7 +2,13 @@
 BIS Mitra - Embedding Models: Dense (sentence-transformers) + Sparse (fastembed BM25) + Cross-Encoder Reranker
 """
 from typing import List, Optional
-from sentence_transformers import SentenceTransformer, CrossEncoder
+try:
+    from sentence_transformers import SentenceTransformer, CrossEncoder
+    _HAS_SENTENCE_TRANSFORMERS = True
+except ImportError:
+    SentenceTransformer = None
+    CrossEncoder = None
+    _HAS_SENTENCE_TRANSFORMERS = False
 from fastembed import SparseTextEmbedding
 from qdrant_client import models
 import numpy as np
