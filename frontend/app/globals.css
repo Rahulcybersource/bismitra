@@ -1,0 +1,194 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* BIS Mitra - Black / Brass / Burgundy Tactile UI */
+@layer base {
+  :root {
+    /* Black / Charcoal Canvas */
+    --background: 30 7% 8%;        /* #171518 */
+    --foreground: 45 20% 92%;      /* Warm off-white */
+    --card: 30 8% 10%;             /* Slightly elevated */
+    --card-foreground: 45 20% 92%;
+    --popover: 30 8% 10%;
+    --popover-foreground: 45 20% 92%;
+
+    /* Brass Accents */
+    --primary: 38 57% 62%;         /* #D6AD68 - Brass */
+    --primary-foreground: 30 7% 8%;
+    --primary-hover: 38 57% 55%;
+    --primary-muted: 38 30% 70%;
+
+    /* Burgundy Highlights */
+    --accent: 344 56% 34%;         /* #872644 - Burgundy */
+    --accent-foreground: 45 20% 92%;
+    --accent-hover: 344 56% 40%;
+    --accent-muted: 344 30% 50%;
+
+    /* Secondary / Muted */
+    --secondary: 30 8% 14%;
+    --secondary-foreground: 45 15% 80%;
+    --muted: 30 8% 14%;
+    --muted-foreground: 30 5% 55%;
+
+    /* Destructive */
+    --destructive: 0 65% 45%;
+    --destructive-foreground: 45 20% 92%;
+
+    /* Borders & Inputs - Brass-tinted */
+    --border: 38 25% 25%;
+    --input: 38 25% 22%;
+    --ring: 38 57% 62%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -20%, hsl(38 30% 12% / 0.4), transparent),
+      radial-gradient(ellipse 60% 40% at 100% 100%, hsl(344 30% 10% / 0.3), transparent);
+    background-attachment: fixed;
+  }
+}
+
+/* Brass-tinted scrollbars */
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Custom scrollbar for citation drawer */
+.citation-drawer::-webkit-scrollbar {
+  width: 8px;
+}
+.citation-drawer::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+.citation-drawer::-webkit-scrollbar-thumb {
+  background: hsl(var(--primary) / 0.5);
+  border-radius: 4px;
+  border: 2px solid hsl(var(--muted));
+}
+.citation-drawer::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary));
+}
+
+/* Markdown styling with tactile feel */
+.prose {
+  @apply text-sm leading-relaxed;
+}
+.prose h1 { @apply text-xl font-bold mt-6 mb-3 text-foreground; }
+.prose h2 { @apply text-lg font-semibold mt-5 mb-2 text-foreground; }
+.prose h3 { @apply text-base font-medium mt-4 mb-2 text-foreground; }
+.prose p { @apply mb-3 text-muted-foreground; }
+.prose ul { @apply list-disc list-inside mb-3 space-y-1; }
+.prose ol { @apply list-decimal list-inside mb-3 space-y-1; }
+.prose code { @apply bg-muted px-1.5 py-0.5 rounded text-xs font-mono text-primary; }
+.prose pre { @apply bg-card border border-border p-3 rounded-lg overflow-x-auto mb-3; }
+.prose pre code { @apply bg-transparent p-0 text-xs text-muted-foreground; }
+.prose a { @apply text-primary underline underline-offset-2 hover:text-primary-hover; }
+.prose blockquote { @apply border-l-4 border-primary pl-4 italic text-muted-foreground my-3; }
+.prose table { @apply w-full border-collapse mb-3; }
+.prose th, .prose td { @apply border border-border p-2 text-left text-xs; }
+.prose th { @apply bg-muted font-semibold text-foreground; }
+
+/* Tactile button states */
+.btn-tactile {
+  @apply relative overflow-hidden transition-all duration-200;
+}
+.btn-tactile::before {
+  content: "";
+  @apply absolute inset-0 bg-gradient-to-b from-transparent to-black/20 opacity-0 transition-opacity;
+}
+.btn-tactile:active::before {
+  @apply opacity-100;
+}
+.btn-tactile:focus-visible {
+  @apply outline-none ring-2 ring-primary ring-offset-2 ring-offset-background;
+}
+
+/* Card elevation */
+.card-elevated {
+  @apply bg-card border border-border/50 shadow-[0_4px_16px_-4px_hsl(0_0%_0%/0.5)];
+}
+
+/* Brass border accent */
+.border-brass {
+  @apply border border-primary/30;
+}
+
+/* Burgundy badge */
+.badge-burgundy {
+  @apply bg-accent/10 text-accent border border-accent/20 px-2 py-0.5 rounded-full text-xs font-medium;
+}
+
+/* Focus styles for accessibility */
+*:focus-visible {
+  @apply outline-none ring-2 ring-primary ring-offset-2 ring-offset-background;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Custom scrollbar for citation drawer */
+.citation-drawer::-webkit-scrollbar {
+  width: 6px;
+}
+.citation-drawer::-webkit-scrollbar-track {
+  background: transparent;
+}
+.citation-drawer::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.3);
+  border-radius: 3px;
+}
+.citation-drawer::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}
+
+/* Markdown styling */
+.prose {
+  @apply text-sm leading-relaxed;
+}
+.prose h1 { @apply text-xl font-bold mt-6 mb-3; }
+.prose h2 { @apply text-lg font-semibold mt-5 mb-2; }
+.prose h3 { @apply text-base font-medium mt-4 mb-2; }
+.prose p { @apply mb-3; }
+.prose ul { @apply list-disc list-inside mb-3 space-y-1; }
+.prose ol { @apply list-decimal list-inside mb-3 space-y-1; }
+.prose code { @apply bg-muted px-1.5 py-0.5 rounded text-xs font-mono; }
+.prose pre { @apply bg-muted p-3 rounded-lg overflow-x-auto mb-3; }
+.prose pre code { @apply bg-transparent p-0 text-xs; }
+.prose a { @apply text-primary underline underline-offset-2; }
+.prose blockquote { @apply border-l-4 border-primary pl-4 italic text-muted-foreground my-3; }
+.prose table { @apply w-full border-collapse mb-3; }
+.prose th, .prose td { @apply border border-border p-2 text-left text-xs; }
+.prose th { @apply bg-muted font-semibold; }

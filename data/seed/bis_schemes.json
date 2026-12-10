@@ -1,0 +1,371 @@
+{
+  "description": "BIS Certification Schemes - Complete Reference",
+  "source": "BIS Conformity Assessment Regulations, Scheme Manuals",
+  "last_updated": "2024-12-01",
+  "schemes": [
+    {
+      "scheme_id": "SCHEME_I",
+      "name": "Scheme-I (ISI Mark)",
+      "description": "Product certification scheme for domestic manufacturers. The ISI mark indicates conformity to Indian Standards.",
+      "applicable_products": "Products under QCO (Quality Control Orders) - Steel, Cement, Domestic Appliances, Toys, Electrical, etc.",
+      "mark": "ISI Mark",
+      "certification_process": [
+        {
+          "step": 1,
+          "title": "Application Submission",
+          "description": "Submit Form-I with required documents on ManakOnline portal",
+          "portal": "https://manakonline.bis.gov.in",
+          "documents": [
+            "Factory registration/incorporation certificate",
+            "List of machinery & equipment",
+            "List of testing equipment",
+            "Process flow chart",
+            "Quality control manual",
+            "Test reports from BIS-recognized lab (not older than 90 days)",
+            "Undertaking for compliance with Scheme-I",
+            "Authorization letter for authorized signatory"
+          ],
+          "timeline_days": 1,
+          "fees_inr": {
+            "application_fee": 1000,
+            "processing_fee": 0
+          }
+        },
+        {
+          "step": 2,
+          "title": "Application Scrutiny",
+          "description": "BIS scrutinizes application for completeness",
+          "timeline_days": 7,
+          "fees_inr": {}
+        },
+        {
+          "step": 3,
+          "title": "Factory Inspection",
+          "description": "BIS officer conducts factory inspection - assesses manufacturing capability, quality control, testing facilities",
+          "timeline_days": 30,
+          "fees_inr": {
+            "inspection_fee_per_man_day": 7000,
+            "travel_expenses": "actual"
+          }
+        },
+        {
+          "step": 4,
+          "title": "Sample Testing",
+          "description": "Samples drawn during inspection tested at BIS-recognized lab",
+          "timeline_days": 30,
+          "fees_inr": {
+            "testing_charges": "as per lab actuals"
+          }
+        },
+        {
+          "step": 5,
+          "title": "Grant of License",
+          "description": "License granted if factory inspection and sample testing are satisfactory",
+          "timeline_days": 15,
+          "fees_inr": {
+            "license_fee_per_year": 10000,
+            "marking_fee": "as per product (0.1% - 1% of ex-factory price)"
+          }
+        },
+        {
+          "step": 6,
+          "title": "Surveillance",
+          "description": "Periodic factory inspections and sample testing (typically 1-2 times per year)",
+          "timeline_days": "ongoing",
+          "fees_inr": {
+            "surveillance_inspection_fee_per_man_day": 7000
+          }
+        }
+      ],
+      "total_estimated_timeline_days": 83,
+      "total_estimated_fees_inr": "Variable (approx ₹50,000 - ₹2,00,000 depending on product)",
+      "validity": "1 year (renewable)",
+      "key_requirements": [
+        "In-house testing lab or access to BIS-recognized lab",
+        "Quality control system in place",
+        "Manufacturing at licensed premises only",
+        "Compliance with relevant IS standards"
+      ],
+      "portal_links": {
+        "application": "https://manakonline.bis.gov.in",
+        "guidelines": "https://www.bis.gov.in/images/Scheme-I-Guidelines.pdf",
+        "fee_structure": "https://www.bis.gov.in/images/Fee-Structure-Scheme-I.pdf"
+      }
+    },
+    {
+      "scheme_id": "SCHEME_II",
+      "name": "Scheme-II (CRS - Compulsory Registration Scheme)",
+      "description": "Registration scheme for electronics & IT products. No factory inspection required - based on test reports from BIS-recognized labs.",
+      "applicable_products": "Electronics: Mobile phones, laptops, adapters, audio/video equipment, LED lights, etc. (30+ product categories)",
+      "mark": "Standard Mark (BIS CRS)",
+      "certification_process": [
+        {
+          "step": 1,
+          "title": "Product Testing",
+          "description": "Get product tested at BIS-recognized lab for applicable IS standard",
+          "timeline_days": 15,
+          "fees_inr": {
+            "testing_charges": "as per lab actuals (typically ₹25,000 - ₹1,00,000)"
+          }
+        },
+        {
+          "step": 2,
+          "title": "Application on CRS Portal",
+          "description": "Register on CRS portal, submit Form-II with test report",
+          "portal": "https://crs.bis.gov.in",
+          "documents": [
+            "Test report from BIS-recognized lab (not older than 90 days)",
+            "Business license/incorporation certificate",
+            "Trademark registration certificate",
+            "Authorization letter",
+            "Product specification sheet",
+            "Undertaking for compliance"
+          ],
+          "timeline_days": 1,
+          "fees_inr": {
+            "application_fee": 1000,
+            "registration_fee_per_product": 10000
+          }
+        },
+        {
+          "step": 3,
+          "title": "Application Processing",
+          "description": "BIS processes application and verifies test report",
+          "timeline_days": 15,
+          "fees_inr": {}
+        },
+        {
+          "step": 4,
+          "title": "Grant of Registration",
+          "description": "Registration number allotted, product can bear Standard Mark",
+          "timeline_days": 5,
+          "fees_inr": {}
+        },
+        {
+          "step": 5,
+          "title": "Surveillance",
+          "description": "Market surveillance - BIS may draw samples for testing",
+          "timeline_days": "ongoing",
+          "fees_inr": {}
+        }
+      ],
+      "total_estimated_timeline_days": 36,
+      "total_estimated_fees_inr": "Variable (approx ₹50,000 - ₹1,50,000 including testing)",
+      "validity": "2 years (renewable)",
+      "key_requirements": [
+        "Valid test report from BIS-recognized lab",
+        "No factory inspection required",
+        "Applicable for both domestic and foreign manufacturers",
+        "Separate registration per product model/series"
+      ],
+      "portal_links": {
+        "application": "https://crs.bis.gov.in",
+        "guidelines": "https://www.bis.gov.in/images/CRS-Guidelines.pdf",
+        "product_list": "https://www.bis.gov.in/images/CRS-Product-List.pdf",
+        "fee_structure": "https://www.bis.gov.in/images/CRS-Fee-Structure.pdf"
+      }
+    },
+    {
+      "scheme_id": "FMCS",
+      "name": "Foreign Manufacturers Certification Scheme (FMCS)",
+      "description": "Scheme for foreign manufacturers to obtain ISI mark license for products exported to India.",
+      "applicable_products": "All products under Scheme-I (ISI Mark) that are manufactured outside India",
+      "mark": "ISI Mark",
+      "certification_process": [
+        {
+          "step": 1,
+          "title": "Appointment of Authorized Indian Representative (AIR)",
+          "description": "Foreign manufacturer must appoint an AIR in India",
+          "timeline_days": 7,
+          "fees_inr": {
+            "air_registration_fee": 5000
+          }
+        },
+        {
+          "step": 2,
+          "title": "Application Submission",
+          "description": "AIR submits application on ManakOnline with foreign factory details",
+          "portal": "https://manakonline.bis.gov.in",
+          "documents": [
+            "Factory registration in country of origin",
+            "List of machinery & testing equipment",
+            "Quality control manual",
+            "Test reports from BIS-recognized lab (not older than 90 days)",
+            "AIR authorization agreement",
+            "Undertaking for compliance",
+            "ISO 9001 certificate (if available)"
+          ],
+          "timeline_days": 1,
+          "fees_inr": {
+            "application_fee": 1000
+          }
+        },
+        {
+          "step": 3,
+          "title": "Application Scrutiny",
+          "description": "BIS scrutinizes application",
+          "timeline_days": 15,
+          "fees_inr": {}
+        },
+        {
+          "step": 4,
+          "title": "Factory Inspection (Foreign)",
+          "description": "BIS officer travels to foreign factory for inspection",
+          "timeline_days": 60,
+          "fees_inr": {
+            "inspection_fee_per_man_day": 7000,
+            "travel_expenses": "actual (airfare, visa, hotel, local transport)",
+            "per_diem": "as per BIS norms"
+          }
+        },
+        {
+          "step": 5,
+          "title": "Sample Testing",
+          "description": "Samples tested at BIS-recognized lab in India",
+          "timeline_days": 30,
+          "fees_inr": {
+            "testing_charges": "as per lab actuals"
+          }
+        },
+        {
+          "step": 6,
+          "title": "Grant of License",
+          "description": "License granted if satisfactory",
+          "timeline_days": 15,
+          "fees_inr": {
+            "license_fee_per_year": 10000,
+            "marking_fee": "as per product"
+          }
+        }
+      ],
+      "total_estimated_timeline_days": 128,
+      "total_estimated_fees_inr": "High (₹5,00,000 - ₹15,00,000+ including travel)",
+      "validity": "1 year (renewable)",
+      "key_requirements": [
+        "Authorized Indian Representative (AIR) mandatory",
+        "Foreign factory inspection by BIS officer",
+        "Higher fees due to international travel",
+        "AIR responsible for compliance in India"
+      ],
+      "portal_links": {
+        "application": "https://manakonline.bis.gov.in",
+        "guidelines": "https://www.bis.gov.in/images/FMCS-Guidelines.pdf",
+        "fee_structure": "https://www.bis.gov.in/images/FMCS-Fee-Structure.pdf"
+      }
+    },
+    {
+      "scheme_id": "ECO_MARK",
+      "name": "Eco-Mark Scheme",
+      "description": "Voluntary environmental certification scheme for eco-friendly products.",
+      "applicable_products": "Soaps & detergents, paints, paper, packaging, textiles, batteries, lubricants, plastics, cosmetics, etc.",
+      "mark": "Eco-Mark Logo",
+      "certification_process": [
+        {
+          "step": 1,
+          "title": "Application Submission",
+          "description": "Submit application with environmental criteria compliance evidence",
+          "timeline_days": 1,
+          "fees_inr": {
+            "application_fee": 5000
+          }
+        },
+        {
+          "step": 2,
+          "title": "Document Evaluation",
+          "description": "BIS evaluates environmental claims and test reports",
+          "timeline_days": 30,
+          "fees_inr": {}
+        },
+        {
+          "step": 3,
+          "title": "Factory Inspection",
+          "description": "Inspection for environmental management practices",
+          "timeline_days": 30,
+          "fees_inr": {
+            "inspection_fee_per_man_day": 7000
+          }
+        },
+        {
+          "step": 4,
+          "title": "Grant of License",
+          "description": "Eco-Mark license granted",
+          "timeline_days": 15,
+          "fees_inr": {
+            "license_fee_per_year": 25000,
+            "marking_fee": "as per product"
+          }
+        }
+      ],
+      "total_estimated_timeline_days": 76,
+      "total_estimated_fees_inr": "Variable (approx ₹1,00,000 - ₹3,00,000)",
+      "validity": "3 years (renewable)",
+      "key_requirements": [
+        "Compliance with specific environmental criteria per product category",
+        "Life cycle assessment may be required",
+        "Voluntary scheme - market differentiation"
+      ],
+      "portal_links": {
+        "guidelines": "https://www.bis.gov.in/images/Eco-Mark-Guidelines.pdf",
+        "criteria": "https://www.bis.gov.in/images/Eco-Mark-Criteria.pdf"
+      }
+    },
+    {
+      "scheme_id": "HALLMARKING",
+      "name": "Hallmarking Scheme (Gold & Silver)",
+      "description": "Mandatory hallmarking of gold and silver jewellery/artefacts under BIS Hallmarking Regulations, 2018.",
+      "applicable_products": "Gold jewellery (14K, 18K, 22K), Silver jewellery (999, 925, 800), Gold coins/medallions",
+      "mark": "BIS Hallmark (HUID - 6 digit alphanumeric)",
+      "certification_process": [
+        {
+          "step": 1,
+          "title": "Jeweller Registration",
+          "description": "Jeweller registers on BIS portal for hallmarking",
+          "portal": "https://manakonline.bis.gov.in",
+          "documents": [
+            "Business registration certificate",
+            "GST registration",
+            "Premises ownership/rent agreement",
+            "List of items to be hallmarked"
+          ],
+          "timeline_days": 7,
+          "fees_inr": {
+            "registration_fee": 1000,
+            "annual_fee": 2000
+          }
+        },
+        {
+          "step": 2,
+          "title": "AHC (Assaying & Hallmarking Centre) Selection",
+          "description": "Jeweller selects BIS-recognized AHC for hallmarking",
+          "timeline_days": 1,
+          "fees_inr": {}
+        },
+        {
+          "step": 3,
+          "title": "Hallmarking Process",
+          "description": "Articles assayed, hallmarked with HUID at AHC",
+          "timeline_days": 1,
+          "fees_inr": {
+            "hallmarking_charge_per_article": "₹35 + GST (gold), ₹25 + GST (silver)",
+            "huid_generation": "included"
+          }
+        }
+      ],
+      "total_estimated_timeline_days": 9,
+      "total_estimated_fees_inr": "Low per article",
+      "validity": "Jeweller registration: 5 years; HUID: permanent per article",
+      "key_requirements": [
+        "Mandatory for gold jewellery sale in India (since June 2021)",
+        "HUID (6-digit alphanumeric) unique per article",
+        "Only BIS-recognized AHCs can hallmark",
+        "Consumer can verify HUID on BIS Care app"
+      ],
+      "portal_links": {
+        "registration": "https://manakonline.bis.gov.in",
+        "ahc_list": "https://www.bis.gov.in/images/AHC-List.pdf",
+        "consumer_verification": "https://www.biscare.gov.in",
+        "regulations": "https://www.bis.gov.in/images/Hallmarking-Regulations-2018.pdf"
+      }
+    }
+  ]
+}

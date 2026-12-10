@@ -1,0 +1,249 @@
+{
+  "description": "BIS Quality Control Orders (QCO) - Mandatory Certification Products",
+  "source": "BIS Portal / Gazette Notifications",
+  "last_updated": "2024-12-01",
+  "products": [
+    {
+      "hsn_code": "8504",
+      "product_category": "Electronics - Power Adapters/Chargers",
+      "product_description": "AC/DC power adapters, mobile chargers, laptop adapters",
+      "applicable_is_codes": ["IS 13252 (Part 1)", "IS 13252 (Part 2)"],
+      "scheme": "Scheme-II (CRS)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 4628(E) dated 29.10.2018",
+      "effective_date": "2019-04-01",
+      "remarks": "Covers USB-C PD chargers, laptop adapters up to 100W"
+    },
+    {
+      "hsn_code": "8517",
+      "product_category": "Electronics - Mobile Phones",
+      "product_description": "Smartphones, feature phones, cordless handsets",
+      "applicable_is_codes": ["IS 13252 (Part 1)", "IS 16333 (Part 1)"],
+      "scheme": "Scheme-II (CRS)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 4628(E) dated 29.10.2018",
+      "effective_date": "2019-04-01",
+      "remarks": "SAR compliance mandatory under IS 16333"
+    },
+    {
+      "hsn_code": "8518",
+      "product_category": "Electronics - Audio Equipment",
+      "product_description": "Headphones, earphones, Bluetooth speakers, soundbars",
+      "applicable_is_codes": ["IS 13252 (Part 1)", "IS 616"],
+      "scheme": "Scheme-II (CRS)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 4628(E) dated 29.10.2018",
+      "effective_date": "2020-07-01",
+      "remarks": "Wireless audio devices under CRS since July 2020"
+    },
+    {
+      "hsn_code": "8508",
+      "product_category": "Domestic Appliances - Vacuum Cleaners",
+      "product_description": "Vacuum cleaners (dry, wet & dry, robotic)",
+      "applicable_is_codes": ["IS 302 (Part 1)", "IS 302 (Part 2/Sec 2)"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 1234(E) dated 20.03.2023",
+      "effective_date": "2024-01-01",
+      "remarks": "New QCO effective Jan 2024"
+    },
+    {
+      "hsn_code": "8516",
+      "product_category": "Domestic Appliances - Electric Heaters",
+      "product_description": "Room heaters, water heaters, immersion rods",
+      "applicable_is_codes": ["IS 302 (Part 1)", "IS 302 (Part 2/Sec 3)"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 1234(E) dated 20.03.2023",
+      "effective_date": "2024-01-01",
+      "remarks": "Includes storage and instant water heaters"
+    },
+    {
+      "hsn_code": "8414",
+      "product_category": "Domestic Appliances - Ceiling Fans",
+      "product_description": "Ceiling fans, table fans, pedestal fans, exhaust fans",
+      "applicable_is_codes": ["IS 374", "IS 302 (Part 1)"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 5678(E) dated 15.11.2022",
+      "effective_date": "2023-07-01",
+      "remarks": "Smart ceiling fans with IoT also covered"
+    },
+    {
+      "hsn_code": "8418",
+      "product_category": "Domestic Appliances - Refrigerators",
+      "product_description": "Refrigerators, freezers, wine coolers",
+      "applicable_is_codes": ["IS 13252 (Part 1)", "IS 14732"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 5678(E) dated 15.11.2022",
+      "effective_date": "2023-07-01",
+      "remarks": "Energy labeling under BEE also required"
+    },
+    {
+      "hsn_code": "8450",
+      "product_category": "Domestic Appliances - Washing Machines",
+      "product_description": "Fully automatic, semi-automatic washing machines",
+      "applicable_is_codes": ["IS 302 (Part 1)", "IS 302 (Part 2/Sec 7)"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 5678(E) dated 15.11.2022",
+      "effective_date": "2023-07-01",
+      "remarks": ""
+    },
+    {
+      "hsn_code": "9503",
+      "product_category": "Toys - Electric/Electronic Toys",
+      "product_description": "Electric toys, remote control toys, battery-operated toys",
+      "applicable_is_codes": ["IS 9873 (Part 1)", "IS 9873 (Part 2)", "IS 9873 (Part 3)", "IS 9873 (Part 4)", "IS 9873 (Part 5)", "IS 9873 (Part 7)", "IS 9873 (Part 9)"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 4629(E) dated 29.10.2018",
+      "effective_date": "2019-01-01",
+      "remarks": "All parts of IS 9873 applicable based on toy type"
+    },
+    {
+      "hsn_code": "9503",
+      "product_category": "Toys - Non-Electric Toys",
+      "product_description": "Plastic toys, wooden toys, soft toys, educational toys",
+      "applicable_is_codes": ["IS 9873 (Part 1)", "IS 9873 (Part 2)", "IS 9873 (Part 3)", "IS 9873 (Part 4)", "IS 9873 (Part 5)", "IS 9873 (Part 7)", "IS 9873 (Part 9)"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 4629(E) dated 29.10.2018",
+      "effective_date": "2019-01-01",
+      "remarks": "Chemical safety (Part 3), Flammability (Part 2) critical"
+    },
+    {
+      "hsn_code": "7208-7212",
+      "product_category": "Steel - Flat Products",
+      "product_description": "Hot rolled, cold rolled steel sheets, coils, plates",
+      "applicable_is_codes": ["IS 2062", "IS 513", "IS 1079", "IS 15911"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 1235(E) dated 20.03.2023",
+      "effective_date": "2023-10-01",
+      "remarks": "Multiple IS codes based on grade/application"
+    },
+    {
+      "hsn_code": "7213-7215",
+      "product_category": "Steel - Long Products",
+      "product_description": "Rebars, wire rods, structural steel",
+      "applicable_is_codes": ["IS 1786", "IS 2062", "IS 432", "IS 1139"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 1235(E) dated 20.03.2023",
+      "effective_date": "2023-10-01",
+      "remarks": "Fe415, Fe500, Fe550 grades covered"
+    },
+    {
+      "hsn_code": "7306",
+      "product_category": "Steel - Pipes & Tubes",
+      "product_description": "ERW, seamless steel pipes for water, gas, structural",
+      "applicable_is_codes": ["IS 1239 (Part 1)", "IS 1239 (Part 2)", "IS 3589", "IS 4923"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 1235(E) dated 20.03.2023",
+      "effective_date": "2023-10-01",
+      "remarks": ""
+    },
+    {
+      "hsn_code": "3924",
+      "product_category": "Plastic - Feeding Bottles",
+      "product_description": "Infant feeding bottles, teats, soothers",
+      "applicable_is_codes": ["IS 14625", "IS 14624"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 2345(E) dated 10.06.2022",
+      "effective_date": "2023-01-01",
+      "remarks": "BPA-free compliance required"
+    },
+    {
+      "hsn_code": "9404",
+      "product_category": "Mattresses - Coir Foam",
+      "product_description": "Coir foam mattresses, rubberized coir",
+      "applicable_is_codes": ["IS 748", "IS 17427"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 2345(E) dated 10.06.2022",
+      "effective_date": "2023-01-01",
+      "remarks": ""
+    },
+    {
+      "hsn_code": "9608",
+      "product_category": "Stationery - Ball Point Pens",
+      "product_description": "Ball point pens, refills, gel pens",
+      "applicable_is_codes": ["IS 15449"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 2345(E) dated 10.06.2022",
+      "effective_date": "2023-01-01",
+      "remarks": ""
+    },
+    {
+      "hsn_code": "8539",
+      "product_category": "Lighting - LED Lamps",
+      "product_description": "LED bulbs, LED tube lights, LED street lights",
+      "applicable_is_codes": ["IS 16102 (Part 1)", "IS 16102 (Part 2)", "IS 10322"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 3456(E) dated 05.09.2022",
+      "effective_date": "2023-04-01",
+      "remarks": "BEE star labeling also mandatory"
+    },
+    {
+      "hsn_code": "8536",
+      "product_category": "Electrical - Switches & Sockets",
+      "product_description": "Switches, sockets, plugs, modular switches",
+      "applicable_is_codes": ["IS 3854", "IS 1293", "IS 4649"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 3456(E) dated 05.09.2022",
+      "effective_date": "2023-04-01",
+      "remarks": "Modular switches under IS 3854"
+    },
+    {
+      "hsn_code": "8414",
+      "product_category": "Pumps - Centrifugal Pumps",
+      "product_description": "Monobloc, submersible, centrifugal water pumps",
+      "applicable_is_codes": ["IS 8034", "IS 14220", "IS 9079"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 3456(E) dated 05.09.2022",
+      "effective_date": "2023-04-01",
+      "remarks": "Agriculture and domestic use"
+    },
+    {
+      "hsn_code": "8501",
+      "product_category": "Electrical - Motors",
+      "product_description": "Single phase, three phase induction motors",
+      "applicable_is_codes": ["IS 12615", "IS 15999", "IS 325"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 3456(E) dated 05.09.2022",
+      "effective_date": "2023-04-01",
+      "remarks": "IE2/IE3 efficiency classes"
+    },
+    {
+      "hsn_code": "8516",
+      "product_category": "Domestic Appliances - Electric Irons",
+      "product_description": "Steam irons, dry irons, garment steamers",
+      "applicable_is_codes": ["IS 302 (Part 1)", "IS 302 (Part 2/Sec 4)"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 5678(E) dated 15.11.2022",
+      "effective_date": "2023-07-01",
+      "remarks": ""
+    },
+    {
+      "hsn_code": "8509",
+      "product_category": "Domestic Appliances - Food Processors",
+      "product_description": "Mixers, grinders, juicers, food processors",
+      "applicable_is_codes": ["IS 302 (Part 1)", "IS 302 (Part 2/Sec 14)"],
+      "scheme": "Scheme-I (ISI Mark)",
+      "mandatory": true,
+      "gazette_notification": "S.O. 5678(E) dated 15.11.2022",
+      "effective_date": "2023-07-01",
+      "remarks": ""
+    }
+  ]
+}

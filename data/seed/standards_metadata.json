@@ -1,0 +1,906 @@
+{
+  "description": "Sample Indian Standards Metadata for Vector DB Ingestion",
+  "source": "BIS Public Standards Abstracts, Draft Standards",
+  "last_updated": "2024-12-01",
+  "standards": [
+    {
+      "is_code": "IS 13252 (Part 1)",
+      "title": "Information Technology Equipment - Safety - Part 1: General Requirements",
+      "year": 2010,
+      "reaffirmed": 2015,
+      "status": "Active",
+      "category": "Electronics & IT",
+      "scheme": "Scheme-II (CRS)",
+      "scope": "Safety requirements for information technology equipment including electrical business equipment and associated equipment",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "2",
+          "title": "Normative References",
+          "page": 2
+        },
+        {
+          "clause_no": "3",
+          "title": "Terms and Definitions",
+          "page": 3
+        },
+        {
+          "clause_no": "4",
+          "title": "General Requirements",
+          "page": 5
+        },
+        {
+          "clause_no": "5",
+          "title": "Marking and Instructions",
+          "page": 8
+        },
+        {
+          "clause_no": "6",
+          "title": "Protection Against Electric Shock",
+          "page": 10
+        },
+        {
+          "clause_no": "7",
+          "title": "Heating Requirements",
+          "page": 15
+        },
+        {
+          "clause_no": "8",
+          "title": "Constructional Requirements",
+          "page": 20
+        },
+        {
+          "clause_no": "9",
+          "title": "Components",
+          "page": 25
+        },
+        {
+          "clause_no": "10",
+          "title": "Power Interface",
+          "page": 30
+        },
+        {
+          "clause_no": "11",
+          "title": "Battery Safety",
+          "page": 35
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_13252_Part_1.pdf",
+      "keywords": ["ITE", "safety", "CRS", "laptop", "adapter", "charger", "power supply", "IEC 60950", "IEC 62368"]
+    },
+    {
+      "is_code": "IS 13252 (Part 2)",
+      "title": "Information Technology Equipment - Safety - Part 2: Power Supply Units",
+      "year": 2010,
+      "reaffirmed": 2015,
+      "status": "Active",
+      "category": "Electronics & IT",
+      "scheme": "Scheme-II (CRS)",
+      "scope": "Safety requirements for power supply units for use with information technology equipment",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "4",
+          "title": "Requirements for Power Supply Units",
+          "page": 5
+        },
+        {
+          "clause_no": "5",
+          "title": "Testing",
+          "page": 10
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_13252_Part_2.pdf",
+      "keywords": ["power supply", "adapter", "charger", "USB-C", "PD", "CRS"]
+    },
+    {
+      "is_code": "IS 16333 (Part 1)",
+      "title": "Mobile Phones - Specific Absorption Rate (SAR) - Measurement Procedure",
+      "year": 2016,
+      "reaffirmed": 2021,
+      "status": "Active",
+      "category": "Electronics & IT",
+      "scheme": "Scheme-II (CRS)",
+      "scope": "Specifies the measurement procedure for Specific Absorption Rate (SAR) of mobile phones",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "4",
+          "title": "SAR Measurement Procedure",
+          "page": 5
+        },
+        {
+          "clause_no": "5",
+          "title": "SAR Limits",
+          "page": 10
+        },
+        {
+          "clause_no": "6",
+          "title": "Test Report Requirements",
+          "page": 15
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_16333_Part_1.pdf",
+      "keywords": ["SAR", "mobile phone", "radiation", "RF exposure", "CRS", "IEC 62209"]
+    },
+    {
+      "is_code": "IS 302 (Part 1)",
+      "title": "Safety of Household and Similar Electrical Appliances - Part 1: General Requirements",
+      "year": 2008,
+      "reaffirmed": 2018,
+      "status": "Active",
+      "category": "Domestic Appliances",
+      "scheme": "Scheme-I (ISI Mark)",
+      "scope": "General safety requirements for household and similar electrical appliances",
+      "key_clauses": [
+        {
+          "clause_no": "5",
+          "title": "General Conditions for Tests",
+          "page": 5
+        },
+        {
+          "clause_no": "6",
+          "title": "Classification",
+          "page": 7
+        },
+        {
+          "clause_no": "7",
+          "title": "Marking and Instructions",
+          "page": 9
+        },
+        {
+          "clause_no": "8",
+          "title": "Protection Against Access to Live Parts",
+          "page": 12
+        },
+        {
+          "clause_no": "10",
+          "title": "Power Input and Current",
+          "page": 15
+        },
+        {
+          "clause_no": "11",
+          "title": "Heating",
+          "page": 18
+        },
+        {
+          "clause_no": "13",
+          "title": "Leakage Current and Electric Strength",
+          "page": 22
+        },
+        {
+          "clause_no": "15",
+          "title": "Moisture Resistance",
+          "page": 26
+        },
+        {
+          "clause_no": "16",
+          "title": "Leakage Current and Electric Strength at Operating Temperature",
+          "page": 28
+        },
+        {
+          "clause_no": "19",
+          "title": "Abnormal Operation",
+          "page": 32
+        },
+        {
+          "clause_no": "20",
+          "title": "Stability and Mechanical Hazards",
+          "page": 35
+        },
+        {
+          "clause_no": "22",
+          "title": "Construction",
+          "page": 38
+        },
+        {
+          "clause_no": "24",
+          "title": "Components",
+          "page": 42
+        },
+        {
+          "clause_no": "25",
+          "title": "Power Supply Connection",
+          "page": 45
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_302_Part_1.pdf",
+      "keywords": ["household appliances", "safety", "ISI mark", "Scheme-I", "IEC 60335-1"]
+    },
+    {
+      "is_code": "IS 302 (Part 2/Sec 2)",
+      "title": "Safety of Household and Similar Electrical Appliances - Part 2: Particular Requirements - Section 2: Vacuum Cleaners",
+      "year": 2009,
+      "reaffirmed": 2018,
+      "status": "Active",
+      "category": "Domestic Appliances",
+      "scheme": "Scheme-I (ISI Mark)",
+      "scope": "Particular safety requirements for vacuum cleaners including dry, wet & dry, and robotic types",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "5",
+          "title": "General Requirements",
+          "page": 3
+        },
+        {
+          "clause_no": "7",
+          "title": "Mechanical Hazards",
+          "page": 5
+        },
+        {
+          "clause_no": "11",
+          "title": "Heating",
+          "page": 8
+        },
+        {
+          "clause_no": "19",
+          "title": "Abnormal Operation",
+          "page": 12
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_302_Part_2_Sec_2.pdf",
+      "keywords": ["vacuum cleaner", "robotic vacuum", "ISI mark", "Scheme-I"]
+    },
+    {
+      "is_code": "IS 302 (Part 2/Sec 3)",
+      "title": "Safety of Household and Similar Electrical Appliances - Part 2: Particular Requirements - Section 3: Room Heaters",
+      "year": 2009,
+      "reaffirmed": 2018,
+      "status": "Active",
+      "category": "Domestic Appliances",
+      "scheme": "Scheme-I (ISI Mark)",
+      "scope": "Particular safety requirements for room heaters including fan heaters, convector heaters, and radiant heaters",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "5",
+          "title": "General Requirements",
+          "page": 3
+        },
+        {
+          "clause_no": "11",
+          "title": "Heating",
+          "page": 5
+        },
+        {
+          "clause_no": "19",
+          "title": "Abnormal Operation",
+          "page": 8
+        },
+        {
+          "clause_no": "20",
+          "title": "Stability",
+          "page": 10
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_302_Part_2_Sec_3.pdf",
+      "keywords": ["room heater", "water heater", "immersion rod", "ISI mark", "Scheme-I"]
+    },
+    {
+      "is_code": "IS 302 (Part 2/Sec 7)",
+      "title": "Safety of Household and Similar Electrical Appliances - Part 2: Particular Requirements - Section 7: Washing Machines",
+      "year": 2010,
+      "reaffirmed": 2018,
+      "status": "Active",
+      "category": "Domestic Appliances",
+      "scheme": "Scheme-I (ISI Mark)",
+      "scope": "Particular safety requirements for washing machines including fully automatic and semi-automatic types",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "5",
+          "title": "General Requirements",
+          "page": 3
+        },
+        {
+          "clause_no": "7",
+          "title": "Mechanical Hazards",
+          "page": 5
+        },
+        {
+          "clause_no": "11",
+          "title": "Heating",
+          "page": 8
+        },
+        {
+          "clause_no": "15",
+          "title": "Moisture Resistance",
+          "page": 11
+        },
+        {
+          "clause_no": "19",
+          "title": "Abnormal Operation",
+          "page": 14
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_302_Part_2_Sec_7.pdf",
+      "keywords": ["washing machine", "fully automatic", "semi-automatic", "ISI mark", "Scheme-I"]
+    },
+    {
+      "is_code": "IS 302 (Part 2/Sec 14)",
+      "title": "Safety of Household and Similar Electrical Appliances - Part 2: Particular Requirements - Section 14: Food Processors",
+      "year": 2010,
+      "reaffirmed": 2018,
+      "status": "Active",
+      "category": "Domestic Appliances",
+      "scheme": "Scheme-I (ISI Mark)",
+      "scope": "Particular safety requirements for food processors, mixers, grinders, juicers",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "5",
+          "title": "General Requirements",
+          "page": 3
+        },
+        {
+          "clause_no": "7",
+          "title": "Mechanical Hazards",
+          "page": 5
+        },
+        {
+          "clause_no": "11",
+          "title": "Heating",
+          "page": 8
+        },
+        {
+          "clause_no": "19",
+          "title": "Abnormal Operation",
+          "page": 11
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_302_Part_2_Sec_14.pdf",
+      "keywords": ["food processor", "mixer grinder", "juicer", "ISI mark", "Scheme-I"]
+    },
+    {
+      "is_code": "IS 374",
+      "title": "Ceiling Fans - Specification",
+      "year": 2019,
+      "reaffirmed": null,
+      "status": "Active",
+      "category": "Domestic Appliances",
+      "scheme": "Scheme-I (ISI Mark)",
+      "scope": "Specifies requirements, testing methods, and marking for ceiling fans including smart/IoT enabled fans",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "4",
+          "title": "Requirements",
+          "page": 3
+        },
+        {
+          "clause_no": "5",
+          "title": "Performance Requirements",
+          "page": 5
+        },
+        {
+          "clause_no": "6",
+          "title": "Temperature Rise Test",
+          "page": 8
+        },
+        {
+          "clause_no": "7",
+          "title": "Insulation Resistance and High Voltage Test",
+          "page": 10
+        },
+        {
+          "clause_no": "8",
+          "title": "Speed Regulation",
+          "page": 12
+        },
+        {
+          "clause_no": "9",
+          "title": "Marking",
+          "page": 14
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_374.pdf",
+      "keywords": ["ceiling fan", "smart fan", "IoT fan", "ISI mark", "Scheme-I"]
+    },
+    {
+      "is_code": "IS 16102 (Part 1)",
+      "title": "LED Lamps for General Lighting Services - Part 1: Safety Requirements",
+      "year": 2022,
+      "reaffirmed": null,
+      "status": "Active",
+      "category": "Lighting",
+      "scheme": "Scheme-I (ISI Mark)",
+      "scope": "Safety requirements for LED lamps for general lighting services",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "4",
+          "title": "Requirements",
+          "page": 3
+        },
+        {
+          "clause_no": "5",
+          "title": "Temperature Rise Test",
+          "page": 5
+        },
+        {
+          "clause_no": "6",
+          "title": "Dielectric Strength Test",
+          "page": 7
+        },
+        {
+          "clause_no": "7",
+          "title": "Photobiological Safety",
+          "page": 9
+        },
+        {
+          "clause_no": "8",
+          "title": "Marking",
+          "page": 11
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_16102_Part_1.pdf",
+      "keywords": ["LED lamp", "LED bulb", "LED tube light", "safety", "ISI mark", "Scheme-I", "BEE labeling"]
+    },
+    {
+      "is_code": "IS 16102 (Part 2)",
+      "title": "LED Lamps for General Lighting Services - Part 2: Performance Requirements",
+      "year": 2022,
+      "reaffirmed": null,
+      "status": "Active",
+      "category": "Lighting",
+      "scheme": "Scheme-I (ISI Mark)",
+      "scope": "Performance requirements for LED lamps for general lighting services",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "4",
+          "title": "Photometric Requirements",
+          "page": 3
+        },
+        {
+          "clause_no": "5",
+          "title": "Colorimetric Requirements",
+          "page": 5
+        },
+        {
+          "clause_no": "6",
+          "title": "Electrical Requirements",
+          "page": 7
+        },
+        {
+          "clause_no": "7",
+          "title": "Lifetime Requirements",
+          "page": 9
+        },
+        {
+          "clause_no": "8",
+          "title": "Marking",
+          "page": 11
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_16102_Part_2.pdf",
+      "keywords": ["LED lamp", "performance", "luminous flux", "CCT", "CRI", "power factor", "lifetime"]
+    },
+    {
+      "is_code": "IS 9873 (Part 1)",
+      "title": "Safety of Toys - Part 1: Mechanical and Physical Properties",
+      "year": 2019,
+      "reaffirmed": null,
+      "status": "Active",
+      "category": "Toys",
+      "scheme": "Scheme-I (ISI Mark)",
+      "scope": "Specifies mechanical and physical safety requirements for toys",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "4",
+          "title": "General Requirements",
+          "page": 3
+        },
+        {
+          "clause_no": "5",
+          "title": "Specific Requirements for Different Toy Types",
+          "page": 5
+        },
+        {
+          "clause_no": "6",
+          "title": "Packaging and Marking",
+          "page": 15
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_9873_Part_1.pdf",
+      "keywords": ["toys", "mechanical safety", "physical properties", "ISI mark", "Scheme-I", "ISO 8124-1"]
+    },
+    {
+      "is_code": "IS 9873 (Part 2)",
+      "title": "Safety of Toys - Part 2: Flammability",
+      "year": 2017,
+      "reaffirmed": 2022,
+      "status": "Active",
+      "category": "Toys",
+      "scheme": "Scheme-I (ISI Mark)",
+      "scope": "Specifies flammability requirements for toys",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "4",
+          "title": "Requirements",
+          "page": 3
+        },
+        {
+          "clause_no": "5",
+          "title": "Test Methods",
+          "page": 5
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_9873_Part_2.pdf",
+      "keywords": ["toys", "flammability", "ISO 8124-2"]
+    },
+    {
+      "is_code": "IS 9873 (Part 3)",
+      "title": "Safety of Toys - Part 3: Migration of Certain Elements",
+      "year": 2017,
+      "reaffirmed": 2022,
+      "status": "Active",
+      "category": "Toys",
+      "scheme": "Scheme-I (ISI Mark)",
+      "scope": "Specifies maximum migration limits for certain elements from toy materials",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "4",
+          "title": "Migration Limits",
+          "page": 3
+        },
+        {
+          "clause_no": "5",
+          "title": "Test Method",
+          "page": 5
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_9873_Part_3.pdf",
+      "keywords": ["toys", "chemical safety", "migration", "lead", "cadmium", "mercury", "ISO 8124-3"]
+    },
+    {
+      "is_code": "IS 2062",
+      "title": "Hot Rolled Medium and High Tensile Structural Steel",
+      "year": 2011,
+      "reaffirmed": 2017,
+      "status": "Active",
+      "category": "Steel",
+      "scheme": "Scheme-I (ISI Mark)",
+      "scope": "Covers requirements for hot rolled medium and high tensile structural steel",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "4",
+          "title": "Manufacture",
+          "page": 3
+        },
+        {
+          "clause_no": "5",
+          "title": "Chemical Composition",
+          "page": 5
+        },
+        {
+          "clause_no": "6",
+          "title": "Mechanical Properties",
+          "page": 7
+        },
+        {
+          "clause_no": "7",
+          "title": "Freedom from Defects",
+          "page": 10
+        },
+        {
+          "clause_no": "8",
+          "title": "Testing",
+          "page": 11
+        },
+        {
+          "clause_no": "9",
+          "title": "Marking",
+          "page": 13
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_2062.pdf",
+      "keywords": ["structural steel", "hot rolled", "ISI mark", "Scheme-I"]
+    },
+    {
+      "is_code": "IS 1786",
+      "title": "High Strength Deformed Steel Bars and Wires for Concrete Reinforcement",
+      "year": 2008,
+      "reaffirmed": 2018,
+      "status": "Active",
+      "category": "Steel",
+      "scheme": "Scheme-I (ISI Mark)",
+      "scope": "Covers requirements for high strength deformed steel bars and wires for concrete reinforcement (Fe415, Fe500, Fe550, Fe600)",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "4",
+          "title": "Manufacture",
+          "page": 3
+        },
+        {
+          "clause_no": "5",
+          "title": "Chemical Composition",
+          "page": 5
+        },
+        {
+          "clause_no": "6",
+          "title": "Mechanical Properties",
+          "page": 7
+        },
+        {
+          "clause_no": "7",
+          "title": "Dimensions and Tolerances",
+          "page": 10
+        },
+        {
+          "clause_no": "8",
+          "title": "Testing",
+          "page": 12
+        },
+        {
+          "clause_no": "9",
+          "title": "Marking",
+          "page": 14
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_1786.pdf",
+      "keywords": ["rebar", "TMT bar", "Fe415", "Fe500", "Fe550", "ISI mark", "Scheme-I"]
+    },
+    {
+      "is_code": "IS 1239 (Part 1)",
+      "title": "Steel Tubes, Tubulars and Other Wrought Steel Fittings - Part 1: Steel Tubes",
+      "year": 2004,
+      "reaffirmed": 2019,
+      "status": "Active",
+      "category": "Steel",
+      "scheme": "Scheme-I (ISI Mark)",
+      "scope": "Specifies requirements for steel tubes for water, gas, and sewage",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "4",
+          "title": "Manufacture",
+          "page": 3
+        },
+        {
+          "clause_no": "5",
+          "title": "Chemical Composition",
+          "page": 5
+        },
+        {
+          "clause_no": "6",
+          "title": "Mechanical Properties",
+          "page": 7
+        },
+        {
+          "clause_no": "7",
+          "title": "Dimensions and Tolerances",
+          "page": 9
+        },
+        {
+          "clause_no": "8",
+          "title": "Testing",
+          "page": 11
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_1239_Part_1.pdf",
+      "keywords": ["steel pipe", "ERW", "water pipe", "gas pipe", "ISI mark", "Scheme-I"]
+    },
+    {
+      "is_code": "IS 1417",
+      "title": "Gold and Gold Alloys - Methods of Test",
+      "year": 2017,
+      "reaffirmed": 2022,
+      "status": "Active",
+      "category": "Hallmarking",
+      "scheme": "Hallmarking Scheme",
+      "scope": "Specifies methods for testing gold and gold alloys for hallmarking",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "4",
+          "title": "Sampling",
+          "page": 3
+        },
+        {
+          "clause_no": "5",
+          "title": "Fire Assay Method",
+          "page": 5
+        },
+        {
+          "clause_no": "6",
+          "title": "XRF Method",
+          "page": 10
+        },
+        {
+          "clause_no": "7",
+          "title": "Touchstone Method",
+          "page": 15
+        },
+        {
+          "clause_no": "8",
+          "title": "Expression of Results",
+          "page": 18
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_1417.pdf",
+      "keywords": ["gold", "hallmarking", "HUID", "assay", "fire assay", "XRF", "purity"]
+    },
+    {
+      "is_code": "IS 14625",
+      "title": "Plastic Feeding Bottles - Specification",
+      "year": 2015,
+      "reaffirmed": 2020,
+      "status": "Active",
+      "category": "Plastic Products",
+      "scheme": "Scheme-I (ISI Mark)",
+      "scope": "Specifies requirements for plastic feeding bottles and teats for infants",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "4",
+          "title": "Requirements",
+          "page": 3
+        },
+        {
+          "clause_no": "5",
+          "title": "Migration Tests",
+          "page": 5
+        },
+        {
+          "clause_no": "6",
+          "title": "Mechanical Tests",
+          "page": 8
+        },
+        {
+          "clause_no": "7",
+          "title": "Marking",
+          "page": 10
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_14625.pdf",
+      "keywords": ["feeding bottle", "infant", "BPA-free", "phthalates", "ISI mark", "Scheme-I"]
+    },
+    {
+      "is_code": "IS 3854",
+      "title": "Switches for Domestic and Similar Purposes",
+      "year": 1997,
+      "reaffirmed": 2018,
+      "status": "Active",
+      "category": "Electrical Accessories",
+      "scheme": "Scheme-I (ISI Mark)",
+      "scope": "Specifies requirements for switches for domestic and similar purposes rated up to 250V AC",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "4",
+          "title": "Requirements",
+          "page": 3
+        },
+        {
+          "clause_no": "5",
+          "title": "Tests",
+          "page": 5
+        },
+        {
+          "clause_no": "6",
+          "title": "Marking",
+          "page": 10
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_3854.pdf",
+      "keywords": ["switch", "domestic", "ISI mark", "Scheme-I", "electrical accessories", "IEC 60669"]
+    },
+    {
+      "is_code": "IS 1293",
+      "title": "Plugs and Socket-Outlets of Rated Voltage up to and Including 250V",
+      "year": 2005,
+      "reaffirmed": 2018,
+      "status": "Active",
+      "category": "Electrical Accessories",
+      "scheme": "Scheme-I (ISI Mark)",
+      "scope": "Specifies requirements for plugs and socket-outlets for domestic and similar purposes",
+      "key_clauses": [
+        {
+          "clause_no": "1",
+          "title": "Scope",
+          "page": 1
+        },
+        {
+          "clause_no": "4",
+          "title": "Requirements",
+          "page": 3
+        },
+        {
+          "clause_no": "5",
+          "title": "Tests",
+          "page": 6
+        },
+        {
+          "clause_no": "6",
+          "title": "Marking",
+          "page": 12
+        }
+      ],
+      "source_url": "https://www.bis.gov.in/standards/IS_1293.pdf",
+      "keywords": ["plug", "socket", "outlet", "ISI mark", "Scheme-I", "electrical accessories", "IEC 60884"]
+    }
+  ]
+}

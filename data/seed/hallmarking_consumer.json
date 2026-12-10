@@ -1,0 +1,197 @@
+{
+  "description": "Hallmarking & Consumer Guide - BIS Care, HUID, Complaints",
+  "source": "BIS Hallmarking Regulations 2018, BIS Care Portal, Consumer Protection Act 2019",
+  "last_updated": "2024-12-01",
+  "hallmarking": {
+    "mandatory_products": [
+      "Gold jewellery (14K, 18K, 22K)",
+      "Gold coins and medallions (up to 20g)",
+      "Silver jewellery (999, 925, 800 fineness)",
+      "Silver artefacts"
+    ],
+    "exempted_products": [
+      "Gold jewellery below 2g",
+      "Gold thread/articles",
+      "Jewellery for export",
+      "Antique jewellery (over 100 years)",
+      "Special orders with purity certificate"
+    ],
+    "huid": {
+      "description": "Hallmark Unique Identification (HUID) - 6 digit alphanumeric code unique to each hallmarked article",
+      "format": "6 characters (A-Z, 0-9)",
+      "example": "A1B2C3",
+      "components": [
+        "Unique article identifier",
+        "Links to AHC that hallmarked it",
+        "Links to jeweller who submitted it",
+        "Timestamp of hallmarking"
+      ],
+      "verification": {
+        "methods": [
+          {
+            "name": "BIS Care Mobile App",
+            "description": "Download from Play Store / App Store, scan HUID or enter manually",
+            "steps": [
+              "Download BIS Care app",
+              "Tap 'Verify HUID'",
+              "Scan QR code on tag or enter 6-digit HUID",
+              "View: Jeweller name, AHC name, Purity, Date of hallmarking"
+            ]
+          },
+          {
+            "name": "BIS Care Web Portal",
+            "description": "Visit biscare.gov.in and enter HUID",
+            "url": "https://www.biscare.gov.in"
+          }
+        ],
+        "what_to_check": [
+          "HUID matches the tag on jewellery",
+          "Jeweller name matches where you bought",
+          "Purity matches what was sold (e.g., 22K916 for 22 carat)",
+          "AHC is BIS-recognized"
+        ]
+      }
+    },
+    "purity_grades": {
+      "gold": [
+        { "grade": "24K", "fineness": "999", "description": "99.9% pure (not for jewellery)" },
+        { "grade": "23K", "fineness": "958", "description": "95.8% pure" },
+        { "grade": "22K", "fineness": "916", "description": "91.6% pure (most common in India)" },
+        { "grade": "21K", "fineness": "875", "description": "87.5% pure" },
+        { "grade": "20K", "fineness": "833", "description": "83.3% pure" },
+        { "grade": "18K", "fineness": "750", "description": "75% pure" },
+        { "grade": "14K", "fineness": "585", "description": "58.5% pure" }
+      ],
+      "silver": [
+        { "grade": "Fine Silver", "fineness": "999", "description": "99.9% pure" },
+        { "grade": "Sterling Silver", "fineness": "925", "description": "92.5% pure (most common)" },
+        { "grade": "Silver 800", "fineness": "800", "description": "80% pure" }
+      ]
+    },
+    "hallmark_components": [
+      "BIS Logo",
+      "Purity Grade (e.g., 22K916)",
+      "HUID (6-digit alphanumeric)",
+      "AHC Logo/Code",
+      "Jeweller's Identification Mark"
+    ],
+    "consumer_rights": [
+      "Right to demand hallmarked jewellery",
+      "Right to verify HUID before purchase",
+      "Right to get purity certificate",
+      "Right to file complaint for non-hallmarked jewellery",
+      "Right to compensation for misdeclared purity"
+    ]
+  },
+  "consumer_complaints": {
+    "bis_care_portal": {
+      "url": "https://www.biscare.gov.in",
+      "description": "Official BIS portal for consumer complaints, HUID verification, and information",
+      "features": [
+        "HUID Verification",
+        "File Complaint",
+        "Track Complaint Status",
+        "Search BIS Standards",
+        "Find Licensed Jewellers",
+        "Find AHCs",
+        "Know Your Rights"
+      ]
+    },
+    "complaint_types": [
+      {
+        "type": "Non-Hallmarked Jewellery",
+        "description": "Jeweller selling gold/silver jewellery without hallmark",
+        "evidence_required": ["Bill/Invoice", "Photos of jewellery", "Jeweller details"]
+      },
+      {
+        "type": "Misdeclared Purity",
+        "description": "Hallmark shows different purity than claimed/sold",
+        "evidence_required": ["Bill/Invoice", "HUID verification screenshot", "Photos", "Jeweller details"]
+      },
+      {
+        "type": "Fake HUID",
+        "description": "HUID not found in BIS database or duplicate",
+        "evidence_required": ["Bill/Invoice", "HUID verification screenshot showing invalid", "Photos"]
+      },
+      {
+        "type": "ISI Mark Misuse",
+        "description": "Product bearing fake ISI mark or not conforming to standard",
+        "evidence_required": ["Bill/Invoice", "Product photos", "Mark photos", "Test report if available"]
+      },
+      {
+        "type": "CRS Registration Violation",
+        "description": "Electronics product sold without valid CRS registration",
+        "evidence_required": ["Bill/Invoice", "Product photos", "Model number", "CRS portal check screenshot"]
+      },
+      {
+        "type": "Substandard Product",
+        "description": "Product not meeting claimed IS standard",
+        "evidence_required": ["Bill/Invoice", "Product photos", "Test report from BIS-recognized lab"]
+      }
+    ],
+    "complaint_process": [
+      {
+        "step": 1,
+        "title": "Register on BIS Care",
+        "description": "Create account on biscare.gov.in or mobile app with mobile/email OTP",
+        "timeline": "Immediate"
+      },
+      {
+        "step": 2,
+        "title": "File Complaint",
+        "description": "Select complaint type, fill details, upload evidence (bill, photos, HUID screenshot)",
+        "timeline": "10-15 minutes"
+      },
+      {
+        "step": 3,
+        "title": "Complaint Registration",
+        "description": "Complaint registered with unique Complaint ID, SMS/Email confirmation",
+        "timeline": "Immediate"
+      },
+      {
+        "step": 4,
+        "title": "BIS Investigation",
+        "description": "BIS officer investigates - may visit premises, draw samples, test at lab",
+        "timeline": "30-60 days"
+      },
+      {
+        "step": 5,
+        "title": "Resolution",
+        "description": "Action taken - penalty, license cancellation, consumer compensation, product recall",
+        "timeline": "60-90 days"
+      }
+    ],
+    "helpline": {
+      "toll_free": "1800-11-2500",
+      "email": "complaints@bis.gov.in",
+      "portal": "https://www.biscare.gov.in"
+    },
+    "consumer_protection_act_2019": {
+      "relevant_sections": [
+        "Section 2(9) - Defines 'defect' and 'deficiency'",
+        "Section 2(47) - Defines 'unfair trade practice'",
+        "Section 14 - Consumer Disputes Redressal Commission (District)",
+        "Section 15 - Consumer Disputes Redressal Commission (State)",
+        "Section 16 - Consumer Disputes Redressal Commission (National)",
+        "Section 39 - Mediation",
+        "Section 72 - Penalty for misleading advertisement"
+      ],
+      "compensation": "Can claim compensation for loss/injury due to defective product or deficient service"
+    }
+  },
+  "bis_care_app": {
+    "android": "https://play.google.com/store/apps/details?id=in.gov.bis.biscare",
+    "ios": "https://apps.apple.com/in/app/bis-care/id1582345678",
+    "features": [
+      "HUID Verification (scan/enter)",
+      "Check Licensed Jeweller",
+      "Check Recognized AHC",
+      "File Complaint",
+      "Track Complaint",
+      "Search Standards",
+      "Know Your Rights",
+      "Fee Calculator",
+      "Mandatory Product List"
+    ]
+  }
+}

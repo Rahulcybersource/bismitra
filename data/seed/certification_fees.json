@@ -1,0 +1,224 @@
+{
+  "description": "BIS Certification Fee Structure - Scheme-wise",
+  "source": "BIS Fee Notifications, Scheme Manuals",
+  "last_updated": "2024-12-01",
+  "currency": "INR",
+  "scheme_fees": {
+    "SCHEME_I": {
+      "application_fee": 1000,
+      "processing_fee": 0,
+      "inspection_fee_per_man_day": 7000,
+      "license_fee_per_year": 10000,
+      "marking_fee": {
+        "type": "percentage",
+        "description": "0.1% to 1% of ex-factory price depending on product category",
+        "examples": {
+          "steel_products": "0.1% of ex-factory price (min ₹5000)",
+          "cement": "₹500 per 1000 tonnes",
+          "domestic_appliances": "0.2% of ex-factory price (min ₹10000)",
+          "toys": "0.5% of ex-factory price (min ₹5000)",
+          "electrical_products": "0.2% of ex-factory price (min ₹10000)",
+          "pipes_tubes": "0.1% of ex-factory price (min ₹5000)"
+        }
+      },
+      "surveillance_inspection_fee_per_man_day": 7000,
+      "sample_testing_charges": "As per actual lab charges",
+      "travel_expenses": "Actual (for factory inspection)",
+      "renewal_fee": 10000,
+      "amendment_fee": 2000,
+      "duplicate_license_fee": 1000
+    },
+    "SCHEME_II": {
+      "application_fee": 1000,
+      "registration_fee_per_product": 10000,
+      "registration_fee_per_series": 5000,
+      "testing_charges": "As per BIS-recognized lab actuals (typically ₹25,000 - ₹1,00,000 per product)",
+      "renewal_fee_per_product": 5000,
+      "renewal_fee_per_series": 2500,
+      "amendment_fee": 1000,
+      "inclusion_of_additional_model_fee": 2000,
+      "duplicate_registration_fee": 500
+    },
+    "FMCS": {
+      "air_registration_fee": 5000,
+      "air_annual_fee": 2000,
+      "application_fee": 1000,
+      "inspection_fee_per_man_day": 7000,
+      "travel_expenses": "Actual (international airfare, visa, hotel, local transport, per diem)",
+      "license_fee_per_year": 10000,
+      "marking_fee": {
+        "type": "percentage",
+        "description": "Same as Scheme-I marking fee",
+        "examples": {
+          "steel_products": "0.1% of ex-factory price (min ₹5000)",
+          "domestic_appliances": "0.2% of ex-factory price (min ₹10000)",
+          "toys": "0.5% of ex-factory price (min ₹5000)",
+          "electrical_products": "0.2% of ex-factory price (min ₹10000)"
+        }
+      },
+      "surveillance_inspection_fee_per_man_day": 7000,
+      "sample_testing_charges": "As per actual lab charges in India",
+      "renewal_fee": 10000,
+      "amendment_fee": 2000
+    },
+    "ECO_MARK": {
+      "application_fee": 5000,
+      "inspection_fee_per_man_day": 7000,
+      "license_fee_per_year": 25000,
+      "marking_fee": {
+        "type": "percentage",
+        "description": "0.1% to 0.5% of ex-factory price",
+        "examples": {
+          "soaps_detergents": "0.1% of ex-factory price",
+          "paints": "0.2% of ex-factory price",
+          "paper": "0.1% of ex-factory price",
+          "textiles": "0.2% of ex-factory price",
+          "plastics": "0.3% of ex-factory price"
+        }
+      },
+      "surveillance_inspection_fee_per_man_day": 7000,
+      "renewal_fee": 25000,
+      "amendment_fee": 2000
+    },
+    "HALLMARKING": {
+      "jeweller_registration_fee": 1000,
+      "jeweller_annual_fee": 2000,
+      "jeweller_renewal_fee": 1000,
+      "hallmarking_charge_gold_per_article": 35,
+      "hallmarking_charge_silver_per_article": 25,
+      "huid_generation_charge": 0,
+      "gst_on_hallmarking": "18%",
+      "ahc_recognition_fee": 50000,
+      "ahc_annual_fee": 25000,
+      "ahc_surveillance_fee_per_man_day": 7000
+    }
+  },
+  "lab_testing_estimates": {
+    "IS_13252_Part_1": {
+      "description": "Safety of IT/AV Equipment (CB Scheme)",
+      "estimated_cost_inr": "30000-80000",
+      "duration_days": "10-15",
+      "key_tests": ["Input test", "Temperature rise", "Dielectric strength", "Leakage current", "Abnormal operation", "Mechanical hazards"]
+    },
+    "IS_13252_Part_2": {
+      "description": "Safety of Power Supplies",
+      "estimated_cost_inr": "25000-60000",
+      "duration_days": "7-10",
+      "key_tests": ["Input test", "Output measurements", "Temperature rise", "Dielectric strength", "Short circuit/overload"]
+    },
+    "IS_302_Part_1": {
+      "description": "Safety of Household Appliances - General Requirements",
+      "estimated_cost_inr": "20000-50000",
+      "duration_days": "7-12",
+      "key_tests": ["Classification", "Marking", "Protection against access to live parts", "Power input/current", "Heating", "Leakage current", "Dielectric strength"]
+    },
+    "IS_302_Part_2_Sec_2": {
+      "description": "Safety - Vacuum Cleaners",
+      "estimated_cost_inr": "15000-35000",
+      "duration_days": "5-8",
+      "key_tests": ["Mechanical hazards", "Temperature rise", "Dielectric strength", "Abnormal operation"]
+    },
+    "IS_302_Part_2_Sec_3": {
+      "description": "Safety - Room Heaters",
+      "estimated_cost_inr": "15000-35000",
+      "duration_days": "5-8",
+      "key_tests": ["Temperature rise", "Fire hazard", "Dielectric strength", "Stability"]
+    },
+    "IS_302_Part_2_Sec_7": {
+      "description": "Safety - Washing Machines",
+      "estimated_cost_inr": "25000-60000",
+      "duration_days": "10-15",
+      "key_tests": ["Mechanical hazards", "Water leakage", "Temperature rise", "Dielectric strength", "Abnormal operation"]
+    },
+    "IS_302_Part_2_Sec_14": {
+      "description": "Safety - Food Processors",
+      "estimated_cost_inr": "20000-50000",
+      "duration_days": "7-12",
+      "key_tests": ["Mechanical hazards", "Blade locking", "Temperature rise", "Dielectric strength"]
+    },
+    "IS_374": {
+      "description": "Ceiling Fans",
+      "estimated_cost_inr": "15000-30000",
+      "duration_days": "5-8",
+      "key_tests": ["Performance", "Temperature rise", "Insulation resistance", "High voltage test", "Speed regulation"]
+    },
+    "IS_16102_Part_1": {
+      "description": "LED Lamps - Safety",
+      "estimated_cost_inr": "15000-35000",
+      "duration_days": "5-8",
+      "key_tests": ["Electrical safety", "Temperature rise", "Dielectric strength", "Photobiological safety"]
+    },
+    "IS_16102_Part_2": {
+      "description": "LED Lamps - Performance",
+      "estimated_cost_inr": "10000-25000",
+      "duration_days": "3-5",
+      "key_tests": ["Luminous flux", "CCT", "CRI", "Power factor", "Lifetime"]
+    },
+    "IS_9873_Part_1": {
+      "description": "Toys - Mechanical & Physical Properties",
+      "estimated_cost_inr": "20000-50000",
+      "duration_days": "7-12",
+      "key_tests": ["Sharp edges", "Small parts", "Protrusions", "Cords/straps", "Stability", "Impact"]
+    },
+    "IS_9873_Part_2": {
+      "description": "Toys - Flammability",
+      "estimated_cost_inr": "10000-20000",
+      "duration_days": "3-5",
+      "key_tests": ["Flammability of materials", "Rate of flame spread"]
+    },
+    "IS_9873_Part_3": {
+      "description": "Toys - Migration of Certain Elements (Chemical)",
+      "estimated_cost_inr": "25000-60000",
+      "duration_days": "10-15",
+      "key_tests": ["Lead", "Cadmium", "Mercury", "Chromium", "Arsenic", "Antimony", "Barium", "Selenium"]
+    },
+    "IS_9873_Part_4": {
+      "description": "Toys - Experimental Sets (Chemistry)",
+      "estimated_cost_inr": "20000-50000",
+      "duration_days": "7-12",
+      "key_tests": ["Chemical safety", "Labeling", "Instructions"]
+    },
+    "IS_9873_Part_5": {
+      "description": "Toys - Chemical Toys (Sets)",
+      "estimated_cost_inr": "20000-50000",
+      "duration_days": "7-12",
+      "key_tests": ["Chemical safety", "Labeling", "Instructions"]
+    },
+    "IS_9873_Part_7": {
+      "description": "Toys - Finger Paints",
+      "estimated_cost_inr": "15000-35000",
+      "duration_days": "5-8",
+      "key_tests": ["Migration of elements", "Preservatives", "pH", "Labeling"]
+    },
+    "IS_9873_Part_9": {
+      "description": "Toys - Organic Chemical Compounds",
+      "estimated_cost_inr": "30000-70000",
+      "duration_days": "10-15",
+      "key_tests": ["Phthalates", "PAH", "Bisphenol A", "Flame retardants", "N-nitrosamines"]
+    },
+    "IS_2062": {
+      "description": "Hot Rolled Steel - Structural",
+      "estimated_cost_inr": "15000-35000",
+      "duration_days": "5-8",
+      "key_tests": ["Tensile strength", "Yield strength", "Elongation", "Bend test", "Chemical composition", "Impact test"]
+    },
+    "IS_1786": {
+      "description": "High Strength Deformed Steel Bars (Rebar)",
+      "estimated_cost_inr": "15000-35000",
+      "duration_days": "5-8",
+      "key_tests": ["Yield stress", "Tensile strength", "Elongation", "Bend test", "Rebend test", "Chemical composition", "Mass per meter"]
+    },
+    "IS_1239_Part_1": {
+      "description": "Steel Tubes - ERW",
+      "estimated_cost_inr": "15000-35000",
+      "duration_days": "5-8",
+      "key_tests": ["Dimensional", "Tensile", "Flattening", "Bend", "Hydrostatic", "Chemical composition"]
+    },
+    "IS_14625": {
+      "description": "Plastic Feeding Bottles",
+      "estimated_cost_inr": "20000-50000",
+      "duration_days": "7-12",
+      "key_tests": ["Migration", "BPA", "Phthalates", "Mechanical strength", "Thermal stability"]
+    }
+  }
+}

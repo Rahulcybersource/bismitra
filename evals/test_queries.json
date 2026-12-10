@@ -1,0 +1,92 @@
+{
+  "description": "Test queries for BIS Mitra RAG evaluation",
+  "queries": [
+    {
+      "id": "q1",
+      "query": "What are the mandatory BIS standards for a smart ceiling fan with remote control?",
+      "persona": "msme",
+      "expected_is_codes": ["IS 374", "IS 302 (Part 1)", "IS 302 (Part 2/Sec 2)"],
+      "expected_scheme": "Scheme-I (ISI Mark)",
+      "expected_mandatory": true,
+      "category": "product_recommendation"
+    },
+    {
+      "id": "q2",
+      "query": "How to get ISI mark certification for steel pipes (IS 1239)?",
+      "persona": "msme",
+      "expected_is_codes": ["IS 1239 (Part 1)"],
+      "expected_scheme": "Scheme-I (ISI Mark)",
+      "expected_steps_include": ["factory inspection", "sample testing", "license fee"],
+      "category": "certification_scheme"
+    },
+    {
+      "id": "q3",
+      "query": "Find BIS-recognized testing labs for IS 13252 in Delhi NCR",
+      "persona": "msme",
+      "expected_is_codes": ["IS 13252 (Part 1)"],
+      "expected_labs_in": ["Delhi", "Gurugram"],
+      "expected_nabl": true,
+      "category": "lab_search"
+    },
+    {
+      "id": "q4",
+      "query": "How to verify gold jewellery hallmark HUID using BIS Care app?",
+      "persona": "consumer",
+      "expected_is_codes": ["IS 1417"],
+      "expected_steps_include": ["BIS Care app", "scan QR", "enter HUID", "verify details"],
+      "category": "hallmarking"
+    },
+    {
+      "id": "q5",
+      "query": "What is the CRS registration process for mobile phone chargers?",
+      "persona": "msme",
+      "expected_is_codes": ["IS 13252 (Part 1)", "IS 13252 (Part 2)"],
+      "expected_scheme": "Scheme-II (CRS)",
+      "expected_steps_include": ["lab testing", "CRS portal", "registration fee"],
+      "category": "certification_scheme"
+    },
+    {
+      "id": "q6",
+      "query": "What are the purity grades for hallmarked gold jewellery in India?",
+      "persona": "consumer",
+      "expected_is_codes": ["IS 1417"],
+      "expected_grades": ["22K916", "18K750", "14K585"],
+      "category": "hallmarking"
+    },
+    {
+      "id": "q7",
+      "query": "File a consumer complaint for fake ISI mark on electrical switch",
+      "persona": "consumer",
+      "expected_is_codes": ["IS 3854", "IS 1293"],
+      "expected_portal": "biscare.gov.in",
+      "expected_helpline": "1800-11-2500",
+      "category": "hallmarking"
+    },
+    {
+      "id": "q8",
+      "query": "Explain clause 11 (Heating) of IS 302 Part 1 for household appliances",
+      "persona": "student",
+      "expected_is_codes": ["IS 302 (Part 1)"],
+      "expected_clause": "11",
+      "category": "standard_lookup"
+    },
+    {
+      "id": "q9",
+      "query": "What are the mandatory toy safety standards under IS 9873?",
+      "persona": "msme",
+      "expected_is_codes": ["IS 9873 (Part 1)", "IS 9873 (Part 2)", "IS 9873 (Part 3)"],
+      "expected_scheme": "Scheme-I (ISI Mark)",
+      "expected_mandatory": true,
+      "category": "product_recommendation"
+    },
+    {
+      "id": "q10",
+      "query": "What is the FMCS process for foreign manufacturer of LED lamps?",
+      "persona": "msme",
+      "expected_is_codes": ["IS 16102 (Part 1)", "IS 16102 (Part 2)"],
+      "expected_scheme": "FMCS",
+      "expected_steps_include": ["AIR", "foreign factory inspection", "travel expenses"],
+      "category": "certification_scheme"
+    }
+  ]
+}

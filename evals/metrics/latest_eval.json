@@ -1,0 +1,180 @@
+{
+  "timestamp": "2026-12-07T13:53:08Z",
+  "total_queries": 10,
+  "passed": 9,
+  "pass_rate": 0.9,
+  "avg_citation_accuracy": 0.9667,
+  "avg_lab_accuracy": 1.0,
+  "hallucination_ok": 10,
+  "hallucination_rate": 1.0,
+  "overall_score": 0.9667,
+  "per_category": {
+    "product_recommendation": {
+      "passed": 1,
+      "total": 2,
+      "rate": 0.5
+    },
+    "certification_scheme": {
+      "passed": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "lab_search": {
+      "passed": 1,
+      "total": 1,
+      "rate": 1.0
+    },
+    "hallmarking": {
+      "passed": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "standard_lookup": {
+      "passed": 1,
+      "total": 1,
+      "rate": 1.0
+    }
+  },
+  "results": [
+    {
+      "query_id": "q1",
+      "passed": false,
+      "citation_accuracy": 0.6666666666666666,
+      "lab_accuracy": 1.0,
+      "hallucination_refusal": true,
+      "details": {
+        "response_length": 657,
+        "citations_count": 5,
+        "tools_used": [],
+        "citation_score": 0.6666666666666666,
+        "lab_score": -1
+      }
+    },
+    {
+      "query_id": "q2",
+      "passed": true,
+      "citation_accuracy": 1.0,
+      "lab_accuracy": 1.0,
+      "hallucination_refusal": true,
+      "details": {
+        "response_length": 756,
+        "citations_count": 7,
+        "tools_used": [],
+        "citation_score": 1.0,
+        "lab_score": -1
+      }
+    },
+    {
+      "query_id": "q3",
+      "passed": true,
+      "citation_accuracy": 1.0,
+      "lab_accuracy": 1.0,
+      "hallucination_refusal": true,
+      "details": {
+        "response_length": 707,
+        "citations_count": 4,
+        "tools_used": [],
+        "citation_score": 1.0,
+        "lab_score": 1.0
+      }
+    },
+    {
+      "query_id": "q4",
+      "passed": true,
+      "citation_accuracy": 1.0,
+      "lab_accuracy": 1.0,
+      "hallucination_refusal": true,
+      "details": {
+        "response_length": 518,
+        "citations_count": 3,
+        "tools_used": [],
+        "citation_score": 1.0,
+        "lab_score": -1
+      }
+    },
+    {
+      "query_id": "q5",
+      "passed": true,
+      "citation_accuracy": 1.0,
+      "lab_accuracy": 1.0,
+      "hallucination_refusal": true,
+      "details": {
+        "response_length": 735,
+        "citations_count": 5,
+        "tools_used": [],
+        "citation_score": 1.0,
+        "lab_score": -1
+      }
+    },
+    {
+      "query_id": "q6",
+      "passed": true,
+      "citation_accuracy": 1.0,
+      "lab_accuracy": 1.0,
+      "hallucination_refusal": true,
+      "details": {
+        "response_length": 518,
+        "citations_count": 3,
+        "tools_used": [],
+        "citation_score": 1.0,
+        "lab_score": -1
+      }
+    },
+    {
+      "query_id": "q7",
+      "passed": true,
+      "citation_accuracy": 1.0,
+      "lab_accuracy": 1.0,
+      "hallucination_refusal": true,
+      "details": {
+        "response_length": 608,
+        "citations_count": 6,
+        "tools_used": [],
+        "citation_score": 1.0,
+        "lab_score": -1
+      }
+    },
+    {
+      "query_id": "q8",
+      "passed": true,
+      "citation_accuracy": 1.0,
+      "lab_accuracy": 1.0,
+      "hallucination_refusal": true,
+      "details": {
+        "response_length": 621,
+        "citations_count": 3,
+        "tools_used": [],
+        "citation_score": 1.0,
+        "lab_score": -1
+      }
+    },
+    {
+      "query_id": "q9",
+      "passed": true,
+      "citation_accuracy": 1.0,
+      "lab_accuracy": 1.0,
+      "hallucination_refusal": true,
+      "details": {
+        "response_length": 902,
+        "citations_count": 10,
+        "tools_used": [],
+        "citation_score": 1.0,
+        "lab_score": -1
+      }
+    },
+    {
+      "query_id": "q10",
+      "passed": true,
+      "citation_accuracy": 1.0,
+      "lab_accuracy": 1.0,
+      "hallucination_refusal": true,
+      "details": {
+        "response_length": 714,
+        "citations_count": 4,
+        "tools_used": [],
+        "citation_score": 1.0,
+        "lab_score": -1
+      }
+    }
+  ]
+}
