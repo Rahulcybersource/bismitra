@@ -18,12 +18,10 @@ WORKDIR /app
 
 # Copy requirements first for better caching
 COPY backend/requirements-deploy.txt ./requirements.txt
-COPY backend/structured_db/requirements.txt ./structured_db_requirements.txt
 
 # Install Python dependencies
 RUN pip install --no-cache-dir --upgrade pip && \
-    pip install --no-cache-dir -r requirements.txt && \
-    pip install --no-cache-dir -r structured_db_requirements.txt
+    pip install --no-cache-dir -r requirements.txt
 
 # ===========================================
 # Production Stage
