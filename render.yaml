@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: bismitra-backend
+    runtime: docker
+    dockerfilePath: backend/Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /api/health/live
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: PYTHONPATH
+        value: /app
+      - key: ALLOWED_ORIGINS
+        value: https://frontend-two-virid-81.vercel.app,http://localhost:3000
+      - key: BHASHINI_INFERENCE_API_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false
